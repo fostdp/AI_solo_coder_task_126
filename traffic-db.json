@@ -1,0 +1,3622 @@
+{
+  "trafficStats": [
+    {
+      "id": 1,
+      "timestamp": "2026-05-05T07:14:13.981Z",
+      "avg_speed": 444.6,
+      "queue_length": 0,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-05-05T07:14:18.970Z",
+      "avg_speed": 390.1,
+      "queue_length": 0,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-05-05T07:14:23.970Z",
+      "avg_speed": 485.8,
+      "queue_length": 3,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-05-05T07:14:28.969Z",
+      "avg_speed": 492.5,
+      "queue_length": 4,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-05-05T07:14:33.971Z",
+      "avg_speed": 509.2,
+      "queue_length": 7,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-05-05T07:14:38.968Z",
+      "avg_speed": 440.7,
+      "queue_length": 7,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-05-05T07:14:43.970Z",
+      "avg_speed": 535.9,
+      "queue_length": 11,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-05-05T07:14:48.970Z",
+      "avg_speed": 0,
+      "queue_length": 13,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-05-05T07:14:53.970Z",
+      "avg_speed": 516.6,
+      "queue_length": 15,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-05-05T07:14:58.971Z",
+      "avg_speed": 0,
+      "queue_length": 17,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-05-05T07:15:03.973Z",
+      "avg_speed": 0,
+      "queue_length": 20,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-05-05T07:15:08.971Z",
+      "avg_speed": 453,
+      "queue_length": 21,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-05-05T07:15:13.971Z",
+      "avg_speed": 459.1,
+      "queue_length": 22,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-05-05T07:15:18.973Z",
+      "avg_speed": 0,
+      "queue_length": 26,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 15,
+      "timestamp": "2026-05-05T07:15:23.971Z",
+      "avg_speed": 547.8,
+      "queue_length": 28,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 16,
+      "timestamp": "2026-05-05T07:15:28.971Z",
+      "avg_speed": 466.2,
+      "queue_length": 29,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 17,
+      "timestamp": "2026-05-05T07:15:34.121Z",
+      "avg_speed": 0,
+      "queue_length": 33,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 18,
+      "timestamp": "2026-05-05T07:15:39.122Z",
+      "avg_speed": 413.9,
+      "queue_length": 34,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 19,
+      "timestamp": "2026-05-05T07:15:44.121Z",
+      "avg_speed": 453.4,
+      "queue_length": 36,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 20,
+      "timestamp": "2026-05-05T07:15:49.121Z",
+      "avg_speed": 380.8,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 21,
+      "timestamp": "2026-05-05T07:15:54.123Z",
+      "avg_speed": 464.1,
+      "queue_length": 40,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 22,
+      "timestamp": "2026-05-05T07:15:59.124Z",
+      "avg_speed": 0,
+      "queue_length": 43,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 23,
+      "timestamp": "2026-05-05T07:17:06.207Z",
+      "avg_speed": 44.6,
+      "queue_length": 0,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 24,
+      "timestamp": "2026-05-05T07:17:11.208Z",
+      "avg_speed": 23.1,
+      "queue_length": 2,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 25,
+      "timestamp": "2026-05-05T07:17:16.208Z",
+      "avg_speed": 41.8,
+      "queue_length": 5,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 26,
+      "timestamp": "2026-05-05T07:17:21.209Z",
+      "avg_speed": 0,
+      "queue_length": 7,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 27,
+      "timestamp": "2026-05-05T07:17:26.210Z",
+      "avg_speed": 44.8,
+      "queue_length": 9,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 28,
+      "timestamp": "2026-05-05T07:17:31.207Z",
+      "avg_speed": 43.1,
+      "queue_length": 10,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 29,
+      "timestamp": "2026-05-05T07:17:36.208Z",
+      "avg_speed": 35.6,
+      "queue_length": 12,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 30,
+      "timestamp": "2026-05-05T07:17:41.208Z",
+      "avg_speed": 47.9,
+      "queue_length": 15,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 31,
+      "timestamp": "2026-05-05T07:17:46.211Z",
+      "avg_speed": 51.8,
+      "queue_length": 17,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 32,
+      "timestamp": "2026-05-05T07:17:51.208Z",
+      "avg_speed": 51.4,
+      "queue_length": 19,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 33,
+      "timestamp": "2026-05-05T07:17:56.209Z",
+      "avg_speed": 37.8,
+      "queue_length": 21,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 34,
+      "timestamp": "2026-05-05T07:18:01.210Z",
+      "avg_speed": 41,
+      "queue_length": 23,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 35,
+      "timestamp": "2026-05-05T07:18:06.210Z",
+      "avg_speed": 54.9,
+      "queue_length": 25,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 36,
+      "timestamp": "2026-05-05T07:18:11.210Z",
+      "avg_speed": 0,
+      "queue_length": 28,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 37,
+      "timestamp": "2026-05-05T07:18:16.209Z",
+      "avg_speed": 50.2,
+      "queue_length": 30,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 38,
+      "timestamp": "2026-05-05T07:18:21.210Z",
+      "avg_speed": 44.8,
+      "queue_length": 32,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 39,
+      "timestamp": "2026-05-05T07:18:26.211Z",
+      "avg_speed": 0,
+      "queue_length": 35,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 40,
+      "timestamp": "2026-05-05T07:18:31.213Z",
+      "avg_speed": 0,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 41,
+      "timestamp": "2026-05-05T07:18:36.209Z",
+      "avg_speed": 47.6,
+      "queue_length": 39,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 42,
+      "timestamp": "2026-05-05T07:18:41.211Z",
+      "avg_speed": 52.1,
+      "queue_length": 40,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 43,
+      "timestamp": "2026-05-05T07:18:46.211Z",
+      "avg_speed": 51.8,
+      "queue_length": 43,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 44,
+      "timestamp": "2026-05-05T07:18:51.210Z",
+      "avg_speed": 0,
+      "queue_length": 46,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 45,
+      "timestamp": "2026-05-05T07:18:56.210Z",
+      "avg_speed": 45.6,
+      "queue_length": 48,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 46,
+      "timestamp": "2026-05-05T07:19:01.211Z",
+      "avg_speed": 0,
+      "queue_length": 51,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 47,
+      "timestamp": "2026-05-05T07:19:06.210Z",
+      "avg_speed": 0,
+      "queue_length": 54,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 48,
+      "timestamp": "2026-05-05T07:19:11.210Z",
+      "avg_speed": 0,
+      "queue_length": 56,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 49,
+      "timestamp": "2026-05-05T07:19:16.211Z",
+      "avg_speed": 0,
+      "queue_length": 59,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 50,
+      "timestamp": "2026-05-05T07:19:21.211Z",
+      "avg_speed": 0,
+      "queue_length": 61,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 51,
+      "timestamp": "2026-05-05T07:19:26.210Z",
+      "avg_speed": 33.4,
+      "queue_length": 63,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 52,
+      "timestamp": "2026-05-05T07:19:31.194Z",
+      "avg_speed": 0,
+      "queue_length": 66,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 53,
+      "timestamp": "2026-05-05T07:19:36.195Z",
+      "avg_speed": 0,
+      "queue_length": 69,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 54,
+      "timestamp": "2026-05-05T07:19:41.195Z",
+      "avg_speed": 0,
+      "queue_length": 71,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 55,
+      "timestamp": "2026-05-05T07:19:46.195Z",
+      "avg_speed": 0,
+      "queue_length": 74,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 56,
+      "timestamp": "2026-05-05T07:19:51.195Z",
+      "avg_speed": 0,
+      "queue_length": 76,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 57,
+      "timestamp": "2026-05-05T07:19:56.194Z",
+      "avg_speed": 0,
+      "queue_length": 79,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 58,
+      "timestamp": "2026-05-05T07:20:01.195Z",
+      "avg_speed": 0,
+      "queue_length": 81,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 59,
+      "timestamp": "2026-05-05T07:20:06.199Z",
+      "avg_speed": 0,
+      "queue_length": 84,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 60,
+      "timestamp": "2026-05-05T07:20:11.194Z",
+      "avg_speed": 0,
+      "queue_length": 86,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 61,
+      "timestamp": "2026-05-05T07:20:16.194Z",
+      "avg_speed": 0,
+      "queue_length": 89,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 62,
+      "timestamp": "2026-05-05T07:20:21.196Z",
+      "avg_speed": 0,
+      "queue_length": 91,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 63,
+      "timestamp": "2026-05-05T07:20:26.195Z",
+      "avg_speed": 0,
+      "queue_length": 94,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 64,
+      "timestamp": "2026-05-05T07:20:31.195Z",
+      "avg_speed": 0,
+      "queue_length": 96,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 65,
+      "timestamp": "2026-05-05T07:20:36.196Z",
+      "avg_speed": 0,
+      "queue_length": 99,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 66,
+      "timestamp": "2026-05-05T07:20:41.197Z",
+      "avg_speed": 0,
+      "queue_length": 101,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 67,
+      "timestamp": "2026-05-05T07:20:46.195Z",
+      "avg_speed": 0,
+      "queue_length": 104,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 68,
+      "timestamp": "2026-05-05T07:20:51.195Z",
+      "avg_speed": 0,
+      "queue_length": 106,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 69,
+      "timestamp": "2026-05-05T07:20:56.195Z",
+      "avg_speed": 0,
+      "queue_length": 109,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 70,
+      "timestamp": "2026-05-05T07:21:01.198Z",
+      "avg_speed": 0,
+      "queue_length": 111,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 71,
+      "timestamp": "2026-05-05T07:21:06.197Z",
+      "avg_speed": 0,
+      "queue_length": 114,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 72,
+      "timestamp": "2026-05-05T07:21:11.197Z",
+      "avg_speed": 0,
+      "queue_length": 116,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 73,
+      "timestamp": "2026-05-05T07:21:16.198Z",
+      "avg_speed": 0,
+      "queue_length": 119,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 74,
+      "timestamp": "2026-05-05T07:21:21.196Z",
+      "avg_speed": 0,
+      "queue_length": 121,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 75,
+      "timestamp": "2026-05-05T07:21:26.196Z",
+      "avg_speed": 0,
+      "queue_length": 124,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 76,
+      "timestamp": "2026-05-05T07:21:31.214Z",
+      "avg_speed": 0,
+      "queue_length": 126,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 77,
+      "timestamp": "2026-05-05T07:21:36.198Z",
+      "avg_speed": 0,
+      "queue_length": 129,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 78,
+      "timestamp": "2026-05-05T07:21:41.198Z",
+      "avg_speed": 0,
+      "queue_length": 131,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 79,
+      "timestamp": "2026-05-05T07:21:46.198Z",
+      "avg_speed": 0,
+      "queue_length": 134,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 80,
+      "timestamp": "2026-05-05T07:21:51.197Z",
+      "avg_speed": 0,
+      "queue_length": 136,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 81,
+      "timestamp": "2026-05-05T07:21:56.208Z",
+      "avg_speed": 0,
+      "queue_length": 139,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 82,
+      "timestamp": "2026-05-05T07:22:01.198Z",
+      "avg_speed": 0,
+      "queue_length": 141,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 83,
+      "timestamp": "2026-05-05T07:22:06.200Z",
+      "avg_speed": 0,
+      "queue_length": 144,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 84,
+      "timestamp": "2026-05-05T07:22:11.200Z",
+      "avg_speed": 0,
+      "queue_length": 146,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 85,
+      "timestamp": "2026-05-05T07:22:16.200Z",
+      "avg_speed": 0,
+      "queue_length": 149,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 86,
+      "timestamp": "2026-05-05T07:22:21.201Z",
+      "avg_speed": 0,
+      "queue_length": 151,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 87,
+      "timestamp": "2026-05-05T07:22:26.200Z",
+      "avg_speed": 47.5,
+      "queue_length": 153,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 88,
+      "timestamp": "2026-05-05T07:22:31.199Z",
+      "avg_speed": 0,
+      "queue_length": 156,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 89,
+      "timestamp": "2026-05-05T07:22:36.199Z",
+      "avg_speed": 0,
+      "queue_length": 159,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 90,
+      "timestamp": "2026-05-05T07:22:41.199Z",
+      "avg_speed": 0,
+      "queue_length": 161,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 91,
+      "timestamp": "2026-05-05T07:22:46.201Z",
+      "avg_speed": 0,
+      "queue_length": 164,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 92,
+      "timestamp": "2026-05-05T07:22:51.201Z",
+      "avg_speed": 0,
+      "queue_length": 166,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 93,
+      "timestamp": "2026-05-05T07:22:56.205Z",
+      "avg_speed": 0,
+      "queue_length": 169,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 94,
+      "timestamp": "2026-05-05T07:23:01.202Z",
+      "avg_speed": 0,
+      "queue_length": 171,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 95,
+      "timestamp": "2026-05-05T07:23:06.201Z",
+      "avg_speed": 0,
+      "queue_length": 174,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 96,
+      "timestamp": "2026-05-05T07:23:11.200Z",
+      "avg_speed": 0,
+      "queue_length": 176,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 97,
+      "timestamp": "2026-05-05T07:23:16.200Z",
+      "avg_speed": 0,
+      "queue_length": 179,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 98,
+      "timestamp": "2026-05-05T07:23:21.206Z",
+      "avg_speed": 0,
+      "queue_length": 181,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 99,
+      "timestamp": "2026-05-05T07:23:26.202Z",
+      "avg_speed": 0,
+      "queue_length": 184,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 100,
+      "timestamp": "2026-05-05T07:23:31.202Z",
+      "avg_speed": 0,
+      "queue_length": 186,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 101,
+      "timestamp": "2026-05-05T07:23:36.201Z",
+      "avg_speed": 0,
+      "queue_length": 189,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 102,
+      "timestamp": "2026-05-05T07:23:41.202Z",
+      "avg_speed": 0,
+      "queue_length": 191,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 103,
+      "timestamp": "2026-05-05T07:23:46.201Z",
+      "avg_speed": 0,
+      "queue_length": 194,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 104,
+      "timestamp": "2026-05-05T07:23:51.201Z",
+      "avg_speed": 0,
+      "queue_length": 196,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 105,
+      "timestamp": "2026-05-05T07:23:56.250Z",
+      "avg_speed": 0,
+      "queue_length": 199,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 106,
+      "timestamp": "2026-05-05T07:24:01.206Z",
+      "avg_speed": 0,
+      "queue_length": 201,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 107,
+      "timestamp": "2026-05-05T07:24:06.203Z",
+      "avg_speed": 0,
+      "queue_length": 204,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 108,
+      "timestamp": "2026-05-05T07:24:11.203Z",
+      "avg_speed": 0,
+      "queue_length": 206,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 109,
+      "timestamp": "2026-05-05T07:24:16.203Z",
+      "avg_speed": 0,
+      "queue_length": 209,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 110,
+      "timestamp": "2026-05-05T07:24:21.205Z",
+      "avg_speed": 0,
+      "queue_length": 211,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 111,
+      "timestamp": "2026-05-05T07:24:26.203Z",
+      "avg_speed": 0,
+      "queue_length": 214,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 112,
+      "timestamp": "2026-05-05T07:24:31.207Z",
+      "avg_speed": 0,
+      "queue_length": 216,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 113,
+      "timestamp": "2026-05-05T07:24:36.203Z",
+      "avg_speed": 0,
+      "queue_length": 219,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 114,
+      "timestamp": "2026-05-05T07:24:41.203Z",
+      "avg_speed": 0,
+      "queue_length": 221,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 115,
+      "timestamp": "2026-05-05T07:24:46.205Z",
+      "avg_speed": 0,
+      "queue_length": 224,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 116,
+      "timestamp": "2026-05-05T07:24:51.207Z",
+      "avg_speed": 0,
+      "queue_length": 226,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 117,
+      "timestamp": "2026-05-05T07:24:56.203Z",
+      "avg_speed": 0,
+      "queue_length": 229,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 118,
+      "timestamp": "2026-05-05T07:25:01.204Z",
+      "avg_speed": 0,
+      "queue_length": 231,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 119,
+      "timestamp": "2026-05-05T07:25:06.205Z",
+      "avg_speed": 0,
+      "queue_length": 234,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 120,
+      "timestamp": "2026-05-05T07:25:11.207Z",
+      "avg_speed": 0,
+      "queue_length": 236,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 121,
+      "timestamp": "2026-05-05T07:25:16.205Z",
+      "avg_speed": 0,
+      "queue_length": 239,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 122,
+      "timestamp": "2026-05-05T07:25:21.206Z",
+      "avg_speed": 0,
+      "queue_length": 241,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 123,
+      "timestamp": "2026-05-05T07:25:26.207Z",
+      "avg_speed": 0,
+      "queue_length": 244,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 124,
+      "timestamp": "2026-05-05T07:25:31.206Z",
+      "avg_speed": 0,
+      "queue_length": 246,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 125,
+      "timestamp": "2026-05-05T07:25:36.205Z",
+      "avg_speed": 0,
+      "queue_length": 249,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 126,
+      "timestamp": "2026-05-05T07:25:41.211Z",
+      "avg_speed": 0,
+      "queue_length": 251,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 127,
+      "timestamp": "2026-05-05T07:25:46.205Z",
+      "avg_speed": 0,
+      "queue_length": 254,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 128,
+      "timestamp": "2026-05-05T07:25:51.207Z",
+      "avg_speed": 0,
+      "queue_length": 256,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 129,
+      "timestamp": "2026-05-05T07:25:56.205Z",
+      "avg_speed": 0,
+      "queue_length": 259,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 130,
+      "timestamp": "2026-05-05T07:26:01.206Z",
+      "avg_speed": 0,
+      "queue_length": 261,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 131,
+      "timestamp": "2026-05-05T07:26:06.208Z",
+      "avg_speed": 0,
+      "queue_length": 264,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 132,
+      "timestamp": "2026-05-05T07:26:11.208Z",
+      "avg_speed": 0,
+      "queue_length": 266,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 133,
+      "timestamp": "2026-05-05T07:26:16.207Z",
+      "avg_speed": 0,
+      "queue_length": 269,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 134,
+      "timestamp": "2026-05-05T07:26:21.207Z",
+      "avg_speed": 0,
+      "queue_length": 271,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 135,
+      "timestamp": "2026-05-05T07:26:26.207Z",
+      "avg_speed": 0,
+      "queue_length": 274,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 136,
+      "timestamp": "2026-05-05T07:26:31.208Z",
+      "avg_speed": 0,
+      "queue_length": 276,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 137,
+      "timestamp": "2026-05-05T07:26:36.208Z",
+      "avg_speed": 0,
+      "queue_length": 279,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 138,
+      "timestamp": "2026-05-05T07:26:41.206Z",
+      "avg_speed": 0,
+      "queue_length": 281,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 139,
+      "timestamp": "2026-05-05T07:26:46.208Z",
+      "avg_speed": 0,
+      "queue_length": 284,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 140,
+      "timestamp": "2026-05-05T07:26:51.210Z",
+      "avg_speed": 0,
+      "queue_length": 286,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 141,
+      "timestamp": "2026-05-05T07:26:56.207Z",
+      "avg_speed": 0,
+      "queue_length": 289,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 142,
+      "timestamp": "2026-05-05T07:27:01.213Z",
+      "avg_speed": 0,
+      "queue_length": 291,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 143,
+      "timestamp": "2026-05-05T07:27:06.208Z",
+      "avg_speed": 0,
+      "queue_length": 294,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 144,
+      "timestamp": "2026-05-05T07:27:11.207Z",
+      "avg_speed": 0,
+      "queue_length": 296,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 145,
+      "timestamp": "2026-05-05T07:27:16.209Z",
+      "avg_speed": 0,
+      "queue_length": 299,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 146,
+      "timestamp": "2026-05-05T07:27:21.208Z",
+      "avg_speed": 0,
+      "queue_length": 301,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 147,
+      "timestamp": "2026-05-05T07:27:26.209Z",
+      "avg_speed": 0,
+      "queue_length": 304,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 148,
+      "timestamp": "2026-05-05T07:27:31.209Z",
+      "avg_speed": 0,
+      "queue_length": 306,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 149,
+      "timestamp": "2026-05-05T07:27:36.209Z",
+      "avg_speed": 0,
+      "queue_length": 309,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 150,
+      "timestamp": "2026-05-05T07:27:41.209Z",
+      "avg_speed": 0,
+      "queue_length": 311,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 151,
+      "timestamp": "2026-05-05T07:27:46.210Z",
+      "avg_speed": 0,
+      "queue_length": 314,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 152,
+      "timestamp": "2026-05-05T07:27:51.217Z",
+      "avg_speed": 0,
+      "queue_length": 316,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 153,
+      "timestamp": "2026-05-05T07:27:56.208Z",
+      "avg_speed": 0,
+      "queue_length": 319,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 154,
+      "timestamp": "2026-05-05T07:28:01.209Z",
+      "avg_speed": 0,
+      "queue_length": 321,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 155,
+      "timestamp": "2026-05-05T07:28:06.208Z",
+      "avg_speed": 0,
+      "queue_length": 324,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 156,
+      "timestamp": "2026-05-05T07:28:11.210Z",
+      "avg_speed": 0,
+      "queue_length": 326,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 157,
+      "timestamp": "2026-05-05T07:28:16.210Z",
+      "avg_speed": 0,
+      "queue_length": 329,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 158,
+      "timestamp": "2026-05-05T07:28:21.211Z",
+      "avg_speed": 0,
+      "queue_length": 331,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 159,
+      "timestamp": "2026-05-05T07:28:26.211Z",
+      "avg_speed": 0,
+      "queue_length": 334,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 160,
+      "timestamp": "2026-05-05T07:28:31.211Z",
+      "avg_speed": 0,
+      "queue_length": 336,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 161,
+      "timestamp": "2026-05-05T07:28:36.215Z",
+      "avg_speed": 0,
+      "queue_length": 339,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 162,
+      "timestamp": "2026-05-05T07:28:41.212Z",
+      "avg_speed": 0,
+      "queue_length": 341,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 163,
+      "timestamp": "2026-05-05T07:28:46.211Z",
+      "avg_speed": 0,
+      "queue_length": 344,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 164,
+      "timestamp": "2026-05-05T07:28:51.211Z",
+      "avg_speed": 0,
+      "queue_length": 346,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 165,
+      "timestamp": "2026-05-05T07:28:56.211Z",
+      "avg_speed": 0,
+      "queue_length": 349,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 166,
+      "timestamp": "2026-05-05T07:29:01.211Z",
+      "avg_speed": 0,
+      "queue_length": 351,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 167,
+      "timestamp": "2026-05-05T07:29:06.212Z",
+      "avg_speed": 0,
+      "queue_length": 354,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 168,
+      "timestamp": "2026-05-05T07:29:11.212Z",
+      "avg_speed": 0,
+      "queue_length": 356,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 169,
+      "timestamp": "2026-05-05T07:29:16.211Z",
+      "avg_speed": 0,
+      "queue_length": 359,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 170,
+      "timestamp": "2026-05-05T07:29:21.196Z",
+      "avg_speed": 0,
+      "queue_length": 361,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 171,
+      "timestamp": "2026-05-05T07:29:26.195Z",
+      "avg_speed": 0,
+      "queue_length": 364,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 172,
+      "timestamp": "2026-05-05T07:29:31.195Z",
+      "avg_speed": 0,
+      "queue_length": 366,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 173,
+      "timestamp": "2026-05-05T07:29:36.196Z",
+      "avg_speed": 0,
+      "queue_length": 369,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 174,
+      "timestamp": "2026-05-05T07:29:41.196Z",
+      "avg_speed": 0,
+      "queue_length": 371,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 175,
+      "timestamp": "2026-05-05T07:29:46.196Z",
+      "avg_speed": 0,
+      "queue_length": 374,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 176,
+      "timestamp": "2026-05-05T07:29:51.197Z",
+      "avg_speed": 0,
+      "queue_length": 376,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 177,
+      "timestamp": "2026-05-05T07:29:56.207Z",
+      "avg_speed": 0,
+      "queue_length": 379,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 178,
+      "timestamp": "2026-05-05T07:30:01.198Z",
+      "avg_speed": 0,
+      "queue_length": 381,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 179,
+      "timestamp": "2026-05-05T07:30:06.196Z",
+      "avg_speed": 0,
+      "queue_length": 384,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 180,
+      "timestamp": "2026-05-05T07:30:11.220Z",
+      "avg_speed": 0,
+      "queue_length": 386,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 181,
+      "timestamp": "2026-05-05T07:30:16.301Z",
+      "avg_speed": 0,
+      "queue_length": 389,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 182,
+      "timestamp": "2026-05-05T07:30:21.305Z",
+      "avg_speed": 0,
+      "queue_length": 391,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 183,
+      "timestamp": "2026-05-05T07:30:26.300Z",
+      "avg_speed": 0,
+      "queue_length": 394,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 184,
+      "timestamp": "2026-05-05T07:32:55.374Z",
+      "avg_speed": 0,
+      "queue_length": 0,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 185,
+      "timestamp": "2026-05-05T07:33:00.370Z",
+      "avg_speed": 0,
+      "queue_length": 2,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 186,
+      "timestamp": "2026-05-05T07:33:05.373Z",
+      "avg_speed": 26.8,
+      "queue_length": 2,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 187,
+      "timestamp": "2026-05-05T07:33:10.370Z",
+      "avg_speed": 39,
+      "queue_length": 5,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 188,
+      "timestamp": "2026-05-05T07:33:15.368Z",
+      "avg_speed": 0,
+      "queue_length": 8,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 189,
+      "timestamp": "2026-05-05T07:33:20.370Z",
+      "avg_speed": 39.4,
+      "queue_length": 10,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 190,
+      "timestamp": "2026-05-05T07:33:25.369Z",
+      "avg_speed": 0,
+      "queue_length": 13,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 191,
+      "timestamp": "2026-05-05T07:33:30.370Z",
+      "avg_speed": 19.8,
+      "queue_length": 12,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 192,
+      "timestamp": "2026-05-05T07:33:35.371Z",
+      "avg_speed": 40.7,
+      "queue_length": 12,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 193,
+      "timestamp": "2026-05-05T07:33:40.369Z",
+      "avg_speed": 6.7,
+      "queue_length": 13,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 194,
+      "timestamp": "2026-05-05T07:33:45.374Z",
+      "avg_speed": 4.6,
+      "queue_length": 12,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 195,
+      "timestamp": "2026-05-05T07:33:50.370Z",
+      "avg_speed": 29,
+      "queue_length": 15,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 196,
+      "timestamp": "2026-05-05T07:33:55.374Z",
+      "avg_speed": 26.4,
+      "queue_length": 16,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 197,
+      "timestamp": "2026-05-05T07:34:00.372Z",
+      "avg_speed": 46.2,
+      "queue_length": 19,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 198,
+      "timestamp": "2026-05-05T07:34:05.371Z",
+      "avg_speed": 0,
+      "queue_length": 22,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 199,
+      "timestamp": "2026-05-05T07:34:10.371Z",
+      "avg_speed": 23.4,
+      "queue_length": 20,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 200,
+      "timestamp": "2026-05-05T07:34:15.371Z",
+      "avg_speed": 2.8,
+      "queue_length": 22,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 201,
+      "timestamp": "2026-05-05T07:34:20.376Z",
+      "avg_speed": 17.1,
+      "queue_length": 21,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 202,
+      "timestamp": "2026-05-05T07:34:25.373Z",
+      "avg_speed": 13.8,
+      "queue_length": 19,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 203,
+      "timestamp": "2026-05-05T07:34:30.372Z",
+      "avg_speed": 0,
+      "queue_length": 23,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 204,
+      "timestamp": "2026-05-05T07:34:35.370Z",
+      "avg_speed": 24.3,
+      "queue_length": 22,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 205,
+      "timestamp": "2026-05-05T07:34:40.371Z",
+      "avg_speed": 0,
+      "queue_length": 26,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 206,
+      "timestamp": "2026-05-05T07:34:45.371Z",
+      "avg_speed": 22.3,
+      "queue_length": 26,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 207,
+      "timestamp": "2026-05-05T07:34:50.373Z",
+      "avg_speed": 18.6,
+      "queue_length": 25,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 208,
+      "timestamp": "2026-05-05T07:34:55.373Z",
+      "avg_speed": 23.4,
+      "queue_length": 26,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 209,
+      "timestamp": "2026-05-05T07:35:00.371Z",
+      "avg_speed": 13.9,
+      "queue_length": 24,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 210,
+      "timestamp": "2026-05-05T07:35:05.371Z",
+      "avg_speed": 42.8,
+      "queue_length": 27,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 211,
+      "timestamp": "2026-05-05T07:35:10.372Z",
+      "avg_speed": 19.1,
+      "queue_length": 26,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 212,
+      "timestamp": "2026-05-05T07:35:15.372Z",
+      "avg_speed": 15.8,
+      "queue_length": 26,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 213,
+      "timestamp": "2026-05-05T07:35:20.371Z",
+      "avg_speed": 5.4,
+      "queue_length": 29,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 214,
+      "timestamp": "2026-05-05T07:35:25.374Z",
+      "avg_speed": 4.8,
+      "queue_length": 29,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 215,
+      "timestamp": "2026-05-05T07:35:30.370Z",
+      "avg_speed": 11.7,
+      "queue_length": 29,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 216,
+      "timestamp": "2026-05-05T07:35:35.372Z",
+      "avg_speed": 2,
+      "queue_length": 29,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 217,
+      "timestamp": "2026-05-05T07:35:40.372Z",
+      "avg_speed": 12,
+      "queue_length": 30,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 218,
+      "timestamp": "2026-05-05T07:35:45.355Z",
+      "avg_speed": 3.9,
+      "queue_length": 31,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 219,
+      "timestamp": "2026-05-05T07:35:50.372Z",
+      "avg_speed": 36.3,
+      "queue_length": 30,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 220,
+      "timestamp": "2026-05-05T07:35:55.371Z",
+      "avg_speed": 26.9,
+      "queue_length": 31,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 221,
+      "timestamp": "2026-05-05T07:36:00.372Z",
+      "avg_speed": 1.7,
+      "queue_length": 31,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 222,
+      "timestamp": "2026-05-05T07:36:05.372Z",
+      "avg_speed": 5.1,
+      "queue_length": 34,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 223,
+      "timestamp": "2026-05-05T07:36:10.371Z",
+      "avg_speed": 17,
+      "queue_length": 30,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 224,
+      "timestamp": "2026-05-05T07:36:15.372Z",
+      "avg_speed": 2.9,
+      "queue_length": 31,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 225,
+      "timestamp": "2026-05-05T07:36:20.423Z",
+      "avg_speed": 6.9,
+      "queue_length": 33,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 226,
+      "timestamp": "2026-05-05T07:36:25.424Z",
+      "avg_speed": 4,
+      "queue_length": 32,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 227,
+      "timestamp": "2026-05-05T07:36:30.425Z",
+      "avg_speed": 11,
+      "queue_length": 31,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 228,
+      "timestamp": "2026-05-05T07:36:35.429Z",
+      "avg_speed": 2.1,
+      "queue_length": 34,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 229,
+      "timestamp": "2026-05-05T07:36:40.426Z",
+      "avg_speed": 1.2,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 230,
+      "timestamp": "2026-05-05T07:36:45.426Z",
+      "avg_speed": 2.4,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 231,
+      "timestamp": "2026-05-05T07:36:50.426Z",
+      "avg_speed": 16.5,
+      "queue_length": 39,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 232,
+      "timestamp": "2026-05-05T07:36:55.426Z",
+      "avg_speed": 19.9,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 233,
+      "timestamp": "2026-05-05T07:37:00.425Z",
+      "avg_speed": 19.6,
+      "queue_length": 40,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 234,
+      "timestamp": "2026-05-05T07:37:05.426Z",
+      "avg_speed": 3.2,
+      "queue_length": 36,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 235,
+      "timestamp": "2026-05-05T07:37:10.428Z",
+      "avg_speed": 3.6,
+      "queue_length": 38,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 236,
+      "timestamp": "2026-05-05T07:37:15.427Z",
+      "avg_speed": 3.7,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 237,
+      "timestamp": "2026-05-05T07:37:20.427Z",
+      "avg_speed": 14.1,
+      "queue_length": 33,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 238,
+      "timestamp": "2026-05-05T07:37:25.428Z",
+      "avg_speed": 10.1,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 239,
+      "timestamp": "2026-05-05T07:37:30.427Z",
+      "avg_speed": 14.5,
+      "queue_length": 36,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 240,
+      "timestamp": "2026-05-05T07:37:35.430Z",
+      "avg_speed": 11,
+      "queue_length": 34,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 241,
+      "timestamp": "2026-05-05T07:37:40.426Z",
+      "avg_speed": 10.1,
+      "queue_length": 34,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 242,
+      "timestamp": "2026-05-05T07:37:45.427Z",
+      "avg_speed": 2.9,
+      "queue_length": 33,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 243,
+      "timestamp": "2026-05-05T07:37:50.427Z",
+      "avg_speed": 3.4,
+      "queue_length": 38,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 244,
+      "timestamp": "2026-05-05T07:37:55.427Z",
+      "avg_speed": 2.5,
+      "queue_length": 39,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 245,
+      "timestamp": "2026-05-05T07:38:00.426Z",
+      "avg_speed": 1.9,
+      "queue_length": 36,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 246,
+      "timestamp": "2026-05-05T07:38:05.427Z",
+      "avg_speed": 1.7,
+      "queue_length": 35,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 247,
+      "timestamp": "2026-05-05T07:38:10.428Z",
+      "avg_speed": 10.7,
+      "queue_length": 32,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 248,
+      "timestamp": "2026-05-05T07:38:15.427Z",
+      "avg_speed": 10.5,
+      "queue_length": 30,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 249,
+      "timestamp": "2026-05-05T07:38:20.431Z",
+      "avg_speed": 1.7,
+      "queue_length": 30,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 250,
+      "timestamp": "2026-05-05T07:38:25.431Z",
+      "avg_speed": 1.6,
+      "queue_length": 28,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 251,
+      "timestamp": "2026-05-05T07:38:30.435Z",
+      "avg_speed": 5.9,
+      "queue_length": 31,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 252,
+      "timestamp": "2026-05-05T07:38:35.428Z",
+      "avg_speed": 5.4,
+      "queue_length": 33,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 253,
+      "timestamp": "2026-05-05T07:38:40.429Z",
+      "avg_speed": 5.1,
+      "queue_length": 35,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 254,
+      "timestamp": "2026-05-05T07:38:45.434Z",
+      "avg_speed": 1.1,
+      "queue_length": 36,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 255,
+      "timestamp": "2026-05-05T07:38:50.429Z",
+      "avg_speed": 4.9,
+      "queue_length": 33,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 256,
+      "timestamp": "2026-05-05T07:38:55.429Z",
+      "avg_speed": 5.9,
+      "queue_length": 33,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 257,
+      "timestamp": "2026-05-05T07:39:00.430Z",
+      "avg_speed": 5.3,
+      "queue_length": 33,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 258,
+      "timestamp": "2026-05-05T07:39:05.430Z",
+      "avg_speed": 1.3,
+      "queue_length": 36,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 259,
+      "timestamp": "2026-05-05T07:39:10.430Z",
+      "avg_speed": 8.5,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 260,
+      "timestamp": "2026-05-05T07:39:15.429Z",
+      "avg_speed": 9.9,
+      "queue_length": 38,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 261,
+      "timestamp": "2026-05-05T07:39:20.429Z",
+      "avg_speed": 4.1,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 262,
+      "timestamp": "2026-05-05T07:39:25.429Z",
+      "avg_speed": 5.5,
+      "queue_length": 39,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 263,
+      "timestamp": "2026-05-05T07:39:30.431Z",
+      "avg_speed": 4,
+      "queue_length": 39,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 264,
+      "timestamp": "2026-05-05T07:39:35.432Z",
+      "avg_speed": 7.3,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 265,
+      "timestamp": "2026-05-05T07:39:40.431Z",
+      "avg_speed": 3.7,
+      "queue_length": 37,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 266,
+      "timestamp": "2026-05-05T07:39:45.430Z",
+      "avg_speed": 3.7,
+      "queue_length": 38,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 267,
+      "timestamp": "2026-05-05T07:39:50.430Z",
+      "avg_speed": 4,
+      "queue_length": 40,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 268,
+      "timestamp": "2026-05-05T07:39:55.430Z",
+      "avg_speed": 4,
+      "queue_length": 40,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 269,
+      "timestamp": "2026-05-05T07:40:00.431Z",
+      "avg_speed": 4.4,
+      "queue_length": 39,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 270,
+      "timestamp": "2026-05-05T07:40:05.430Z",
+      "avg_speed": 1.1,
+      "queue_length": 39,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 271,
+      "timestamp": "2026-05-05T07:40:10.431Z",
+      "avg_speed": 0.9,
+      "queue_length": 44,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 272,
+      "timestamp": "2026-05-05T07:40:15.432Z",
+      "avg_speed": 1.3,
+      "queue_length": 44,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 273,
+      "timestamp": "2026-05-05T07:40:20.433Z",
+      "avg_speed": 1.3,
+      "queue_length": 44,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 274,
+      "timestamp": "2026-05-05T07:40:25.433Z",
+      "avg_speed": 0.9,
+      "queue_length": 45,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 275,
+      "timestamp": "2026-05-05T07:40:30.431Z",
+      "avg_speed": 5.4,
+      "queue_length": 45,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 276,
+      "timestamp": "2026-05-05T07:40:35.440Z",
+      "avg_speed": 1.1,
+      "queue_length": 45,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 277,
+      "timestamp": "2026-05-05T07:40:40.440Z",
+      "avg_speed": 1,
+      "queue_length": 43,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 278,
+      "timestamp": "2026-05-05T07:40:45.435Z",
+      "avg_speed": 0.6,
+      "queue_length": 45,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 279,
+      "timestamp": "2026-05-05T07:40:50.435Z",
+      "avg_speed": 2.7,
+      "queue_length": 46,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 280,
+      "timestamp": "2026-05-05T07:40:55.433Z",
+      "avg_speed": 0.8,
+      "queue_length": 48,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 281,
+      "timestamp": "2026-05-05T07:41:00.433Z",
+      "avg_speed": 0.6,
+      "queue_length": 49,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 282,
+      "timestamp": "2026-05-05T07:41:05.433Z",
+      "avg_speed": 0.6,
+      "queue_length": 51,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 283,
+      "timestamp": "2026-05-05T07:41:10.433Z",
+      "avg_speed": 0.6,
+      "queue_length": 53,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 284,
+      "timestamp": "2026-05-05T07:41:15.433Z",
+      "avg_speed": 5.1,
+      "queue_length": 51,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 285,
+      "timestamp": "2026-05-05T07:41:20.434Z",
+      "avg_speed": 0.7,
+      "queue_length": 52,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 286,
+      "timestamp": "2026-05-05T07:41:25.435Z",
+      "avg_speed": 0.7,
+      "queue_length": 51,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 287,
+      "timestamp": "2026-05-05T07:41:30.433Z",
+      "avg_speed": 3.5,
+      "queue_length": 51,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 288,
+      "timestamp": "2026-05-05T07:41:35.435Z",
+      "avg_speed": 0.7,
+      "queue_length": 54,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 289,
+      "timestamp": "2026-05-05T07:41:40.438Z",
+      "avg_speed": 0.8,
+      "queue_length": 55,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 290,
+      "timestamp": "2026-05-05T07:41:45.436Z",
+      "avg_speed": 0.8,
+      "queue_length": 56,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 291,
+      "timestamp": "2026-05-05T07:41:50.435Z",
+      "avg_speed": 3,
+      "queue_length": 56,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 292,
+      "timestamp": "2026-05-05T07:41:55.436Z",
+      "avg_speed": 3,
+      "queue_length": 57,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 293,
+      "timestamp": "2026-05-05T07:42:00.436Z",
+      "avg_speed": 2.5,
+      "queue_length": 60,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 294,
+      "timestamp": "2026-05-05T07:42:05.435Z",
+      "avg_speed": 0.8,
+      "queue_length": 60,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 295,
+      "timestamp": "2026-05-05T07:42:10.436Z",
+      "avg_speed": 2.7,
+      "queue_length": 57,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 296,
+      "timestamp": "2026-05-05T07:42:15.436Z",
+      "avg_speed": 2.6,
+      "queue_length": 58,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 297,
+      "timestamp": "2026-05-05T07:42:20.436Z",
+      "avg_speed": 3.9,
+      "queue_length": 57,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 298,
+      "timestamp": "2026-05-05T07:42:25.436Z",
+      "avg_speed": 0.6,
+      "queue_length": 58,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 299,
+      "timestamp": "2026-05-05T07:42:30.438Z",
+      "avg_speed": 0.5,
+      "queue_length": 63,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 300,
+      "timestamp": "2026-05-05T07:42:35.436Z",
+      "avg_speed": 2,
+      "queue_length": 61,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 301,
+      "timestamp": "2026-05-05T07:42:40.435Z",
+      "avg_speed": 0.6,
+      "queue_length": 64,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 302,
+      "timestamp": "2026-05-05T07:42:45.435Z",
+      "avg_speed": 0.5,
+      "queue_length": 65,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 303,
+      "timestamp": "2026-05-05T07:42:50.436Z",
+      "avg_speed": 2,
+      "queue_length": 66,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 304,
+      "timestamp": "2026-05-05T07:42:55.437Z",
+      "avg_speed": 0.7,
+      "queue_length": 64,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 305,
+      "timestamp": "2026-05-05T07:43:00.437Z",
+      "avg_speed": 0.5,
+      "queue_length": 62,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 306,
+      "timestamp": "2026-05-05T07:43:05.438Z",
+      "avg_speed": 0.5,
+      "queue_length": 62,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 307,
+      "timestamp": "2026-05-05T07:43:10.440Z",
+      "avg_speed": 0.9,
+      "queue_length": 63,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 308,
+      "timestamp": "2026-05-05T07:43:15.436Z",
+      "avg_speed": 2,
+      "queue_length": 64,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 309,
+      "timestamp": "2026-05-05T07:43:20.437Z",
+      "avg_speed": 2.2,
+      "queue_length": 63,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 310,
+      "timestamp": "2026-05-05T07:43:25.437Z",
+      "avg_speed": 0.6,
+      "queue_length": 65,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 311,
+      "timestamp": "2026-05-05T07:43:30.437Z",
+      "avg_speed": 0.8,
+      "queue_length": 66,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 312,
+      "timestamp": "2026-05-05T07:43:35.439Z",
+      "avg_speed": 3,
+      "queue_length": 65,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 313,
+      "timestamp": "2026-05-05T07:43:40.436Z",
+      "avg_speed": 1.6,
+      "queue_length": 67,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 314,
+      "timestamp": "2026-05-05T07:43:45.437Z",
+      "avg_speed": 1.4,
+      "queue_length": 66,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 315,
+      "timestamp": "2026-05-05T07:43:50.438Z",
+      "avg_speed": 1.9,
+      "queue_length": 69,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 316,
+      "timestamp": "2026-05-05T07:43:55.439Z",
+      "avg_speed": 0.4,
+      "queue_length": 69,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 317,
+      "timestamp": "2026-05-05T07:44:00.437Z",
+      "avg_speed": 0.4,
+      "queue_length": 69,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 318,
+      "timestamp": "2026-05-05T07:44:05.437Z",
+      "avg_speed": 0.5,
+      "queue_length": 70,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 319,
+      "timestamp": "2026-05-05T07:44:10.442Z",
+      "avg_speed": 3.1,
+      "queue_length": 67,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 320,
+      "timestamp": "2026-05-05T07:44:15.441Z",
+      "avg_speed": 1.9,
+      "queue_length": 68,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 321,
+      "timestamp": "2026-05-05T07:44:20.439Z",
+      "avg_speed": 1.5,
+      "queue_length": 69,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 322,
+      "timestamp": "2026-05-05T07:44:25.437Z",
+      "avg_speed": 0.4,
+      "queue_length": 69,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 323,
+      "timestamp": "2026-05-05T07:44:30.440Z",
+      "avg_speed": 0.5,
+      "queue_length": 71,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 324,
+      "timestamp": "2026-05-05T07:44:35.439Z",
+      "avg_speed": 2.6,
+      "queue_length": 69,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 325,
+      "timestamp": "2026-05-05T07:44:40.442Z",
+      "avg_speed": 1.5,
+      "queue_length": 71,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 326,
+      "timestamp": "2026-05-05T07:44:45.439Z",
+      "avg_speed": 0.3,
+      "queue_length": 75,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 327,
+      "timestamp": "2026-05-05T07:44:50.439Z",
+      "avg_speed": 0.6,
+      "queue_length": 75,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 328,
+      "timestamp": "2026-05-05T07:44:55.439Z",
+      "avg_speed": 0.4,
+      "queue_length": 75,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 329,
+      "timestamp": "2026-05-05T07:45:00.442Z",
+      "avg_speed": 1.5,
+      "queue_length": 72,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 330,
+      "timestamp": "2026-05-05T07:45:05.441Z",
+      "avg_speed": 0.4,
+      "queue_length": 74,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 331,
+      "timestamp": "2026-05-05T07:45:10.440Z",
+      "avg_speed": 1.6,
+      "queue_length": 73,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 332,
+      "timestamp": "2026-05-05T07:45:15.439Z",
+      "avg_speed": 0.7,
+      "queue_length": 72,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 333,
+      "timestamp": "2026-05-05T07:45:20.440Z",
+      "avg_speed": 1.2,
+      "queue_length": 72,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 334,
+      "timestamp": "2026-05-05T07:45:25.441Z",
+      "avg_speed": 0.4,
+      "queue_length": 76,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 335,
+      "timestamp": "2026-05-05T07:45:30.440Z",
+      "avg_speed": 0.5,
+      "queue_length": 78,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 336,
+      "timestamp": "2026-05-05T07:45:35.429Z",
+      "avg_speed": 1.6,
+      "queue_length": 77,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 337,
+      "timestamp": "2026-05-05T07:45:40.424Z",
+      "avg_speed": 0.3,
+      "queue_length": 79,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 338,
+      "timestamp": "2026-05-05T07:45:45.423Z",
+      "avg_speed": 0.3,
+      "queue_length": 81,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 339,
+      "timestamp": "2026-05-05T07:45:50.424Z",
+      "avg_speed": 0.3,
+      "queue_length": 83,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 340,
+      "timestamp": "2026-05-05T07:45:55.422Z",
+      "avg_speed": 0.4,
+      "queue_length": 83,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 341,
+      "timestamp": "2026-05-05T07:46:00.423Z",
+      "avg_speed": 1.3,
+      "queue_length": 79,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 342,
+      "timestamp": "2026-05-05T07:46:05.424Z",
+      "avg_speed": 0.4,
+      "queue_length": 83,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 343,
+      "timestamp": "2026-05-05T07:46:10.425Z",
+      "avg_speed": 2,
+      "queue_length": 81,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 344,
+      "timestamp": "2026-05-05T07:46:15.423Z",
+      "avg_speed": 1.3,
+      "queue_length": 82,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 345,
+      "timestamp": "2026-05-05T07:46:20.423Z",
+      "avg_speed": 0.4,
+      "queue_length": 82,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 346,
+      "timestamp": "2026-05-05T07:46:25.424Z",
+      "avg_speed": 0.3,
+      "queue_length": 81,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 347,
+      "timestamp": "2026-05-05T07:46:30.425Z",
+      "avg_speed": 1.1,
+      "queue_length": 85,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 348,
+      "timestamp": "2026-05-05T07:46:35.426Z",
+      "avg_speed": 2.1,
+      "queue_length": 83,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 349,
+      "timestamp": "2026-05-05T07:46:40.424Z",
+      "avg_speed": 0.3,
+      "queue_length": 86,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 350,
+      "timestamp": "2026-05-05T07:46:45.426Z",
+      "avg_speed": 0.4,
+      "queue_length": 86,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 351,
+      "timestamp": "2026-05-05T07:46:50.425Z",
+      "avg_speed": 0.8,
+      "queue_length": 88,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 352,
+      "timestamp": "2026-05-05T07:46:55.428Z",
+      "avg_speed": 0.5,
+      "queue_length": 88,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 353,
+      "timestamp": "2026-05-05T07:47:00.427Z",
+      "avg_speed": 0.4,
+      "queue_length": 89,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 354,
+      "timestamp": "2026-05-05T07:47:05.428Z",
+      "avg_speed": 0.3,
+      "queue_length": 91,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 355,
+      "timestamp": "2026-05-05T07:47:10.431Z",
+      "avg_speed": 1.2,
+      "queue_length": 91,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 356,
+      "timestamp": "2026-05-05T07:47:15.426Z",
+      "avg_speed": 1.1,
+      "queue_length": 92,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 357,
+      "timestamp": "2026-05-05T07:47:20.434Z",
+      "avg_speed": 1.3,
+      "queue_length": 90,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 358,
+      "timestamp": "2026-05-05T07:47:25.430Z",
+      "avg_speed": 0.3,
+      "queue_length": 92,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 359,
+      "timestamp": "2026-05-05T07:47:30.430Z",
+      "avg_speed": 1.2,
+      "queue_length": 91,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 360,
+      "timestamp": "2026-05-05T07:47:35.430Z",
+      "avg_speed": 0.5,
+      "queue_length": 94,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 361,
+      "timestamp": "2026-05-05T07:47:40.429Z",
+      "avg_speed": 0.4,
+      "queue_length": 94,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 362,
+      "timestamp": "2026-05-05T07:47:45.428Z",
+      "avg_speed": 1,
+      "queue_length": 93,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 363,
+      "timestamp": "2026-05-05T07:47:50.434Z",
+      "avg_speed": 1.3,
+      "queue_length": 96,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 364,
+      "timestamp": "2026-05-05T07:47:55.434Z",
+      "avg_speed": 1.2,
+      "queue_length": 93,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 365,
+      "timestamp": "2026-05-05T07:48:00.428Z",
+      "avg_speed": 0.3,
+      "queue_length": 95,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 366,
+      "timestamp": "2026-05-05T07:48:05.431Z",
+      "avg_speed": 1,
+      "queue_length": 94,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 367,
+      "timestamp": "2026-05-05T07:48:10.431Z",
+      "avg_speed": 1.9,
+      "queue_length": 98,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 368,
+      "timestamp": "2026-05-05T07:48:15.433Z",
+      "avg_speed": 0.9,
+      "queue_length": 99,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 369,
+      "timestamp": "2026-05-05T07:48:20.428Z",
+      "avg_speed": 0.5,
+      "queue_length": 101,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 370,
+      "timestamp": "2026-05-05T07:48:25.431Z",
+      "avg_speed": 1.1,
+      "queue_length": 99,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 371,
+      "timestamp": "2026-05-05T07:48:30.430Z",
+      "avg_speed": 1.6,
+      "queue_length": 99,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 372,
+      "timestamp": "2026-05-05T07:48:35.429Z",
+      "avg_speed": 1.3,
+      "queue_length": 101,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 373,
+      "timestamp": "2026-05-05T07:48:40.429Z",
+      "avg_speed": 1.2,
+      "queue_length": 103,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 374,
+      "timestamp": "2026-05-05T07:48:45.429Z",
+      "avg_speed": 0.3,
+      "queue_length": 106,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 375,
+      "timestamp": "2026-05-05T07:48:50.428Z",
+      "avg_speed": 1.6,
+      "queue_length": 104,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 376,
+      "timestamp": "2026-05-05T07:48:55.428Z",
+      "avg_speed": 0.5,
+      "queue_length": 106,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 377,
+      "timestamp": "2026-05-05T07:49:00.429Z",
+      "avg_speed": 1.3,
+      "queue_length": 102,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 378,
+      "timestamp": "2026-05-05T07:49:05.430Z",
+      "avg_speed": 0.3,
+      "queue_length": 104,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 379,
+      "timestamp": "2026-05-05T07:49:10.432Z",
+      "avg_speed": 2.5,
+      "queue_length": 101,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 380,
+      "timestamp": "2026-05-05T07:49:15.430Z",
+      "avg_speed": 1.9,
+      "queue_length": 100,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 381,
+      "timestamp": "2026-05-05T07:49:20.431Z",
+      "avg_speed": 1.2,
+      "queue_length": 100,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 382,
+      "timestamp": "2026-05-05T07:49:25.431Z",
+      "avg_speed": 0.3,
+      "queue_length": 102,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 383,
+      "timestamp": "2026-05-05T07:49:30.430Z",
+      "avg_speed": 1.2,
+      "queue_length": 105,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 384,
+      "timestamp": "2026-05-05T07:49:35.436Z",
+      "avg_speed": 1.2,
+      "queue_length": 103,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 385,
+      "timestamp": "2026-05-05T07:49:40.431Z",
+      "avg_speed": 0.4,
+      "queue_length": 102,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 386,
+      "timestamp": "2026-05-05T07:49:45.431Z",
+      "avg_speed": 0.4,
+      "queue_length": 103,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 387,
+      "timestamp": "2026-05-05T07:49:50.430Z",
+      "avg_speed": 1.3,
+      "queue_length": 103,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 388,
+      "timestamp": "2026-05-05T07:49:55.431Z",
+      "avg_speed": 0.5,
+      "queue_length": 103,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 389,
+      "timestamp": "2026-05-05T07:50:00.430Z",
+      "avg_speed": 0.3,
+      "queue_length": 105,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 390,
+      "timestamp": "2026-05-05T07:50:05.431Z",
+      "avg_speed": 0.3,
+      "queue_length": 105,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 391,
+      "timestamp": "2026-05-05T07:50:10.431Z",
+      "avg_speed": 1,
+      "queue_length": 109,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 392,
+      "timestamp": "2026-05-05T07:50:15.431Z",
+      "avg_speed": 0.3,
+      "queue_length": 111,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 393,
+      "timestamp": "2026-05-05T07:50:20.431Z",
+      "avg_speed": 0.3,
+      "queue_length": 109,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 394,
+      "timestamp": "2026-05-05T07:50:25.432Z",
+      "avg_speed": 0.8,
+      "queue_length": 108,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 395,
+      "timestamp": "2026-05-05T07:50:30.433Z",
+      "avg_speed": 1.5,
+      "queue_length": 108,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 396,
+      "timestamp": "2026-05-05T07:50:35.432Z",
+      "avg_speed": 1.8,
+      "queue_length": 108,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 397,
+      "timestamp": "2026-05-05T07:50:40.435Z",
+      "avg_speed": 1.2,
+      "queue_length": 109,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 398,
+      "timestamp": "2026-05-05T07:50:45.435Z",
+      "avg_speed": 0.7,
+      "queue_length": 111,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 399,
+      "timestamp": "2026-05-05T07:50:50.434Z",
+      "avg_speed": 1.7,
+      "queue_length": 114,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 400,
+      "timestamp": "2026-05-05T07:50:55.435Z",
+      "avg_speed": 1,
+      "queue_length": 114,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 401,
+      "timestamp": "2026-05-05T07:51:00.434Z",
+      "avg_speed": 0.4,
+      "queue_length": 113,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    },
+    {
+      "id": 402,
+      "timestamp": "2026-05-05T07:51:05.434Z",
+      "avg_speed": 0.4,
+      "queue_length": 111,
+      "red_light_duration": 10,
+      "green_light_duration": 10,
+      "traffic_density": 30
+    }
+  ]
+}
